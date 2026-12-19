@@ -1,6 +1,7 @@
 # GDG Week 1 - Introduction to Web Development
 
 **Name:** Ali Mohamud
+**GROUP 1**
 
 ## About This Project
 
